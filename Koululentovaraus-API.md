@@ -1,0 +1,5 @@
+# Koululentovaraus API
+
+## /api
+
+### GET
