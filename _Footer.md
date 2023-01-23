@@ -1,4 +1,4 @@
-# Projektin resurssit
+# Resursseja
 
 ## Fintraffic 
 - [Fintraffic Design System](https://design.fintraffic.fi/594a251b1/p/945198-fintraffic-design-system)
