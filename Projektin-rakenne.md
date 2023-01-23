@@ -9,3 +9,5 @@
 ### CSS (Tailwind)
 
 ## Backend
+
+## Tietokanta
