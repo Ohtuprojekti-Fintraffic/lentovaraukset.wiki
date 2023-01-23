@@ -1,0 +1,18 @@
+# Projektin resurssit
+
+## Fintraffic 
+- [Fintraffic Design System](https://design.fintraffic.fi/594a251b1/p/945198-fintraffic-design-system)
+
+## Käytetyt teknologiat
+- [Jest](https://jestjs.io/docs/getting-started)
+
+### Frontend
+- [React Router](https://reactrouter.com/en/main/start/overview)
+- [React Query](https://react-query-v3.tanstack.com/overview)
+- [Tailwind CSS](https://tailwindcss.com/docs/utility-first)
+
+### Backend
+- []()
+
+### Tietokanta
+- []()
