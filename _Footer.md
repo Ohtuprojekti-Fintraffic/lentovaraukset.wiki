@@ -6,6 +6,9 @@
 ## Käytetyt teknologiat
 - [Jest](https://jestjs.io/docs/getting-started)
 
+### SSO
+- [Azure AD SSO](https://learn.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-react) (?)
+
 ### Frontend
 - [React Router](https://reactrouter.com/en/main/start/overview)
 - [React Query](https://react-query-v3.tanstack.com/overview)
