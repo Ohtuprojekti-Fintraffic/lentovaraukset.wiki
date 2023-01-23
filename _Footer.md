@@ -12,6 +12,7 @@
 - [React Router](https://reactrouter.com/en/main/start/overview)
 - [React Query](https://react-query-v3.tanstack.com/overview)
 - [Tailwind CSS](https://tailwindcss.com/docs/utility-first)
+- [FullCalendar](https://fullcalendar.io/docs/intro)
 
 ### Backend
 - []()
