@@ -1,0 +1,5 @@
+# Koodikäytännöt
+
+## Projektin rakenne
+
+## Lint
