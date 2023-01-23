@@ -5,8 +5,7 @@
 
 ## Käytetyt teknologiat
 - [Jest](https://jestjs.io/docs/getting-started)
-
-### SSO
+- [Ohtup Staging](https://github.com/UniversityOfHelsinkiCS/ohtup-staging)
 - [Azure AD SSO](https://learn.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-react) (?)
 
 ### Frontend
