@@ -11,3 +11,5 @@
 ## Backend
 
 ## Tietokanta
+
+### PostgreSQL
