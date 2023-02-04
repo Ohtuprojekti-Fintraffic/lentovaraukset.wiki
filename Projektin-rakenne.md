@@ -11,7 +11,7 @@ Kalenterikomponentille annetaan varaukset tai vapaat varausikkunat listana, joka
 `handler`-funktiot saavat kalenterikomponentilta muutoksia tai uusia varauksia tehdessä event-olioita. Olio käyttää kuitenkin FullCalendarin [sisäistä tyyppiä](https://github.com/fullcalendar/fullcalendar/blob/main/packages/core/src/api/EventImpl.ts), joka sisältää pääosin saman tiedon kuin kalenterille alunperin annettu olio, mutta osa kentistä on nimetty uudelleen joista tärkeimpinä:
 - start → startStr
 - end → endStr
-
+Handler-funktioissa on mahdollista avata esim. erillisiä modaaleja tai ponnahdusikkunoita ja näyttää tai kerätä näistä lisätietoja esim. palvelimelle lähetettävää kutsua varten. Funktioiden lopuksi kalenterin tila on päivitettävä kutsumalla käytetyn query-hookin refresh-funktiota, joka aiheuttaa kalenterin päivityksen.
 
 ### React Router
 
