@@ -24,7 +24,7 @@ Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](htt
 
 ```TSX
 const {
-  data: renamedData, isLoading, isError, isSuccess, refetch: renamedRefechFunction
+  data: renamedData, isLoading, isError, isSuccess, refetch
 } = useQuery<QueryFuncParamType, ErrorType, DataType>(QueryKeys.exampleKey, queryFunction)
 ```
 
