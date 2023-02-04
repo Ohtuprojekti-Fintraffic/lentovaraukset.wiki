@@ -12,13 +12,17 @@ Kalenterikomponentille annetaan varaukset tai vapaat varausikkunat listana, joka
 - start → startStr
 - end → endStr
 
-Handler-funktioissa on mahdollista avata esim. erillisiä modaaleja tai ponnahdusikkunoita ja näyttää tai kerätä näistä lisätietoja esim. palvelimelle lähetettävää kutsua varten. Funktioiden lopuksi kalenterin tila on päivitettävä kutsumalla käytetyn query-hookin refresh-funktiota, joka aiheuttaa kalenterin päivityksen.
+Handler-funktioissa on mahdollista avata esim. erillisiä modaaleja tai ponnahdusikkunoita ja näyttää tai kerätä näistä lisätietoja esim. palvelimelle lähetettävää kutsua varten. Funktioiden lopuksi kalenterin tila on päivitettävä kutsumalla käytetyn query-hookin refresh-funktiota, joka aiheuttaa kalenterin päivityksen. Kalenteri lukee itse event-listat omaan muistiinsa omassa muodossaan, joten React Queryn `queryClient.invalidateQueries` ei toivotusti aiheuta kalenterin päivittymistä jolloin refresh-funktiota on kutsuttava manuaalisesti.
 
 Kalenterin eri tyyppisten eventtien ulkoasua ja käyttäytymistä on mahdollista hallita myös joukkona antamalla eventit kalenterille [Event Source Objectina](https://fullcalendar.io/docs/event-source-object). Näin voidaan eriyttää varauksien ja vapaiden aikaikkunoiden käyttäytyminen kalenterissa.
 
 ### React Query
 
-Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](https://react-query-v3.tanstack.com/reference/useQuery) ja [`useMutation`](https://react-query-v3.tanstack.com/reference/useMutation)
+Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](https://react-query-v3.tanstack.com/reference/useQuery) ja [`useMutation`](https://react-query-v3.tanstack.com/reference/useMutation) -hookeja. Hookit antavat komponentteihin käytettäväksi useita kyselyn tilaa kuvaavia muuttujia, joita voidaan käyttää hyödyksi käyttöliittymän komponenttien kuten errorien ja latauskuvakkeiden näyttämiseen. Queryt pyrkivät automaattisesti pitämään tiedon ajan tasalla komponenttien uudelleenrenderöityessä ja esim. ikkunoiden kohdistuksen vaihtuessa.
+
+`useQuery`-hookit liittävät haetun datan sille annettuihin `QueryKey`-avaimiin eikä siten hae dataa toista kertaa uudestaan ellei sitä ole merkitty vanhentuneeksi. Avaimet ovat merkkijonoja ja ne talletetaan keskitetysti [QueryKeys](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/blob/main/frontend/src/queries/queryKeys.ts)-enumiin
+
+Hookille annetaan avaimen lisäksi 
 
 ### React Router
 
