@@ -25,7 +25,7 @@ Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](htt
 ```TSX
 const {
   data: renamedData, isLoading, isError, isSuccess, refetch: renamedRefechFunction
-} = useQuery<QueryFunctionParamType, ReturnedErrorType, ReturnedDataType>(QueryKeys.exampleKey, queryFunction)
+} = useQuery<QueryFuncParamType, ErrorType, DataType>(QueryKeys.exampleKey, queryFunction)
 ```
 
 `useQuery`-hookit liittävät haetun datan sille annettuihin `QueryKey`-avaimiin eikä siten hae dataa toista kertaa uudestaan ellei sitä ole merkitty vanhentuneeksi. Avaimet ovat merkkijonoja ja ne sijoitetaan keskitetysti [QueryKeys](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/blob/main/frontend/src/queries/queryKeys.ts)-enumiin. Avaimiksi annetaan myös hookin kutsumassa queryFunction:ssa tarvittavat muuttujariippuvuudet. 
