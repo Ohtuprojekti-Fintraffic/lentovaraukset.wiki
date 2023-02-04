@@ -16,9 +16,11 @@ Handler-funktioissa on mahdollista avata esim. erillisiä modaaleja tai ponnahdu
 
 Kalenterin eri tyyppisten eventtien ulkoasua ja käyttäytymistä on mahdollista hallita myös joukkona antamalla eventit kalenterille [Event Source Objectina](https://fullcalendar.io/docs/event-source-object). Näin voidaan eriyttää varauksien ja vapaiden aikaikkunoiden käyttäytyminen kalenterissa.
 
-### React Router
-
 ### React Query
+
+Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](https://react-query-v3.tanstack.com/reference/useQuery) ja [`useMutation`](https://react-query-v3.tanstack.com/reference/useMutation)
+
+### React Router
 
 ### CSS (Tailwind)
 
