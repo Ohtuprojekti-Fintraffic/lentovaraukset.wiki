@@ -20,7 +20,9 @@ Kalenterikomponentille annetaan varaukset tai vapaat varausikkunat listana, joka
 
 ```TSX
 const handleEventClick = (clickEvent: EventClickArg) => {
-  // e.g. Open event info modal -> modify data
+  // e.g. Open event info modal
+  // -> modify event
+  // -> mutation
   // -> refetch query & refresh calendar
 } 
 
