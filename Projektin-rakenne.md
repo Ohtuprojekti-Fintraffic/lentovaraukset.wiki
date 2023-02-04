@@ -28,6 +28,9 @@ Hookille annetaan avaimen lisäksi
 
 ### CSS (Tailwind)
 
+[Tailwind CSS](https://tailwindcomponents.com/cheatsheet/) -luokat sijoitetaan komponenttien html-elementtien `className`-muuttujaan.
+> Elementteihin on myös mahdollista tehdä omia tyylejä `style`-muuttujaan, mutta pyritään käyttämään tyyleihin vain yhtä järjestelmää
+
 ## Backend
 
 ### Express
