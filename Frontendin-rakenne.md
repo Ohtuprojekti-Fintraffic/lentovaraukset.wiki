@@ -25,7 +25,7 @@ Tiedon noutamiseen ja lähettämiseen palvelimelle käytetään [`useQuery`](htt
 ```TSX
 const {
   data: renamedData, isLoading, isError, isSuccess, refetch
-} = useQuery<QueryFuncParamType, ErrorType, DataType>(QueryKeys.exampleKey, queryFunction)
+} = useQuery<QueryFuncParamType, ErrorType, DataType>(QueryKeys.exampleKey, queryFunction, {/*options e.g. onSuccess*/})
 ```
 
 `useQuery`-hookit liittävät haetun datan sille annettuihin `QueryKey`-avaimiin eikä siten hae dataa toista kertaa uudestaan ellei sitä ole merkitty vanhentuneeksi. Avaimet ovat merkkijonoja ja ne sijoitetaan keskitetysti [QueryKeys](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/blob/main/frontend/src/queries/queryKeys.ts)-enumiin. Avaimiksi annetaan myös hookin kutsumassa queryFunction:ssa tarvittavat muuttujariippuvuudet. 
@@ -33,6 +33,11 @@ const {
 Hookille annetaan avaimen lisäksi `queryFunction`, joka tekee palvelimelle kutsuja ja hakee tietoa sille annettujen avainten perusteella. Funktio voi myös esimerkiksi muuttaa dataa rajapinnan käyttämästä tyypistä käyttöliittymän käyttämään tyyppiin kuten esim. `event`:ien tapauksessa. Funktiot sijoitetaan [queries](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/tree/main/frontend/src/queries)-kansioon omiin tiedostoihinsa queryiden käsittelemän tietorakenteen mukaan.
 
 ### useMutation
+
+```TSX
+const exampleMutation =
+  useMutation<DataType, ErrorType, MutationFuncParamType>(mutationFunction, {/*options e.g. onSuccess*/}))
+```
 
 `useMutation`-hook tarvitsee samaan tapaan `mutationFunctionin`, joka tekee palvelimelle kutsuja ja puolestaan vie tai muuttaa palvelimella olevaa dataa. Mutaatio suoritetaan kutsumalla useMutation-hookin antaman mutation-olion `.mutate()`-funktiota antamalla sille muuttujina tarvittavat tiedot. Mutation-funktiot voidaan sijoittaa samoihin tiedostoihin queryiden kanssa.
 
