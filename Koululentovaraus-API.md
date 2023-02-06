@@ -2,6 +2,13 @@
 
 ## /timeslots
 
+### GET /:id
+
+**Kutsu**
+
+**Vastaus**
+
+
 ### DELETE /:id
 
 **Kutsu**
