@@ -1,5 +1,11 @@
-# Koululentovaraus API
+# /api
 
-## /api
+## /timeslots
 
-### GET
+### DELETE /:id
+
+### PATCH /:id
+
+## /flight-control
+
+### GET /reservation-status
