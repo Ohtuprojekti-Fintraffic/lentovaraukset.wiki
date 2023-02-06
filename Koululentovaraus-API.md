@@ -4,20 +4,20 @@
 
 ### DELETE /:id
 
-#### Kutsu
+*Kutsu*
 
-#### Vastaus
+*Vastaus*
 
 ### PATCH /:id
 
-#### Kutsu
+*Kutsu*
 
-#### Vastaus
+*Vastaus*
 
 ## /flight-control
 
 ### GET /reservation-status
 
-#### Kutsu
+*Kutsu*
 
-#### Vastaus
+*Vastaus*
