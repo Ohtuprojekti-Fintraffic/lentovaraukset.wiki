@@ -21,9 +21,22 @@
 
 **Vastaus**
 
-## /flight-control
+## /reservations
 
-### GET /reservation-status
+### GET /:id
+
+**Kutsu**
+
+**Vastaus**
+
+
+### DELETE /:id
+
+**Kutsu**
+
+**Vastaus**
+
+### PATCH /:id
 
 **Kutsu**
 
