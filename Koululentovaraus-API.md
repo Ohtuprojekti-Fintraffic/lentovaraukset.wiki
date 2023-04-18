@@ -51,3 +51,9 @@
 **Kutsu**
 
 **Vastaus**
+
+### PUT /group/:group
+
+**Kutsu**
+
+**Vastaus**
