@@ -1,6 +1,6 @@
 # /api
 
-## /reservations
+## /:airfieldCode/reservations
 
 ### GET /
 
@@ -26,7 +26,7 @@
 
 **Vastaus**
 
-## /timeslots
+## /:airfieldCode/timeslots
 
 ### GET /
 
@@ -57,3 +57,7 @@
 **Kutsu**
 
 **Vastaus**
+
+## /airfields
+
+## /configurations
