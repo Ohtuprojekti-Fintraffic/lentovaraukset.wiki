@@ -1,34 +1,12 @@
 # /api
 
-## /timeslots
-
-### GET /:id
-
-**Kutsu**
-
-**Vastaus**
-
-
-### DELETE /:id
-
-**Kutsu**
-
-**Vastaus**
-
-### PATCH /:id
-
-**Kutsu**
-
-**Vastaus**
-
 ## /reservations
 
-### GET /:id
+### GET /
 
 **Kutsu**
 
 **Vastaus**
-
 
 ### DELETE /:id
 
@@ -36,7 +14,39 @@
 
 **Vastaus**
 
-### PATCH /:id
+### POST /
+
+**Kutsu**
+
+**Vastaus**
+
+### PUT /:id
+
+**Kutsu**
+
+**Vastaus**
+
+## /timeslots
+
+### GET /
+
+**Kutsu**
+
+**Vastaus**
+
+### DELETE /:id
+
+**Kutsu**
+
+**Vastaus**
+
+### POST /
+
+**Kutsu**
+
+**Vastaus**
+
+### PUT /:id
 
 **Kutsu**
 
