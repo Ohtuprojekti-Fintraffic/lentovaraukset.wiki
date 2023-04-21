@@ -1,5 +1,8 @@
 # Koululentovaraus - Dokumentaatio
 
+## Käyttöohjeet
+### [Käyttöohjeet](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Kayttoohjeet)
+
 ## API
 ### [Koululentovaraus API](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Koululentovaraus-API)
 ### [Tietorakenteet](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Tietorakenteet)
