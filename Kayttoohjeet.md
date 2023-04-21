@@ -12,8 +12,6 @@
 
 ## ATC-käyttäjän oikeuksia vaativat toiminnallisuudet
 
-### Varausikkunoiden tarkasteleminen
-
 ### Varausikkunoiden luominen
 
 ### Varausikkunoiden muokkaaminen
@@ -22,10 +20,10 @@
 
 ### Toistuvan varausikkunan muokkaaminen
 
-### Suljetun vuoron lisääminen
+### Suljetun vuoron luominen
 
 ## Ylläpitäjän oikeuksia vaativat toiminnallisuudet
 
-### Lentokentän tietojen muokkaaminen
+### Lentokentän asetusten muokkaaminen
 
 ### Globaalien asetusten muokkaaminen
