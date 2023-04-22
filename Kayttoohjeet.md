@@ -58,10 +58,21 @@ Suljettuja vuoroja, joiden päälle ei voi lisätä varauksia, voi luoda valitse
 
 ## Ylläpitäjän oikeuksia vaativat toiminnallisuudet
 
-
-
 ### Lentokentän asetusten muokkaaminen
+
+Aktiivisena olevan lentokentän asetuksia voi muokata Hallinta - sivulla. 
+
+<img src=https://user-images.githubusercontent.com/76871257/233785288-570ec68e-1eb9-41fb-a9fb-96ff232061f4.png width=500>
 
 ### Globaalien asetusten muokkaaminen
 
+Globaaleja asetuksia, jotka koskevat kaikkia lentokenttiä, voi muokata Ylläpito - sivulla.
+
+<img src=https://user-images.githubusercontent.com/76871257/233785369-b896ca55-045c-421d-a2b5-575302fb4cb9.png width=500>
+
 ### Lentokentän lisääminen
+
+Uuden lentokentän voi lisätä Ylläpito - sivulla.
+
+<img src=https://user-images.githubusercontent.com/76871257/233785392-59c8bb39-5552-48bd-abf3-5499090a6513.png width=500>
+
