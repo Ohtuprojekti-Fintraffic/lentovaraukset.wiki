@@ -52,7 +52,13 @@ Kaikkia toistuvaan ryhmään kuuluvia varausikkunoita voidaan muokata samalla ke
 
 ### Suljetun vuoron luominen
 
+Suljettuja vuoroja, joiden päälle ei voi lisätä varauksia, voi luoda valitsemalla Lisää suljettuja vuoroja - valintaruudun. Suljetut vuorot näkyvät oranssina varausikkunanäkymässä ja punaisena varausnäkymässä. Jos suljettu varaus luodaan olemassa olevien varausten päälle, alla olevat varaukset poistetaan.
+
+![image](https://user-images.githubusercontent.com/76871257/233776841-373d95de-271e-4e49-8862-ee946f4e2e89.png)  
+
 ## Ylläpitäjän oikeuksia vaativat toiminnallisuudet
+
+
 
 ### Lentokentän asetusten muokkaaminen
 
