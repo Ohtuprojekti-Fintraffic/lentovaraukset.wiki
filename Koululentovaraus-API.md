@@ -1,5 +1,3 @@
-Toistuvien timeslottien dokumentaatio tulossa:exclamation:
-
 # /api/:airfieldCode/timeslots
 
 Seuraavat päätepisteet ovat saatavilla varausikkunoiden kanssa työskentelyyn:
