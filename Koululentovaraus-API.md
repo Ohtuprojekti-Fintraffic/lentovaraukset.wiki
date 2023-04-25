@@ -135,7 +135,7 @@ POST /api/EFHK/timeslots
 
 - Menetelmä: PUT
 - Päätepiste: `/api/:airfieldCode/timeslots/:id`
-- Kuvaus: Päivittää varausikkunan annetulla ID:llä.
+- Kuvaus: Päivittää varausikkunan annetulla ID:llä. Mahdollisuus myös muokata varausikkunasta toistuva.
 - Lähetettävä data: JSON-objekti, joka sisältää päivitetyt varausikkunan tiedot.
 
 ##### Vastaus
@@ -144,7 +144,7 @@ POST /api/EFHK/timeslots
 - Sisältötyyppi: application/json
 - Vastauksen sisältö: Päivitetty varausikkunaobjekti.
 
-#### Esimerkki
+#### Esimerkki (muokkaus)
 
 ##### Pyyntö
 
@@ -179,6 +179,72 @@ PUT /api/EFHK/timeslots/3
 }
 ```
 
+#### Esimerkki (toistuvuuden luonti)
+
+##### Pyyntö
+
+```
+PUT /api/EFHK/timeslots/4
+```
+
+##### Lähetettävä data
+
+```
+{
+  "start": "2023-05-01T12:00:00Z",
+  "end": "2023-05-01T14:00:00Z",
+  "type": "unavailable",
+  "group": null,
+  "info": "Säännölliset huoltotyöt",
+  "airfieldCode": "EFHK",
+  "periodEnd": "2023-05-31T23:59:59Z",
+  "days": {
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": false,
+    "sunday": false
+  }
+}
+```
+
+##### Vastaus
+
+```
+[
+  {
+    "id": 4,
+    "start": "2023-05-01T12:00:00Z",
+    "end": "2023-05-01T14:00:00Z",
+    "type": "unavailable",
+    "group": "group-1649000000000",
+    "info": "Säännölliset huoltotyöt",
+    "airfieldCode": "EFHK"
+  },
+  {
+    "id": 5,
+    "start": "2023-05-02T12:00:00Z",
+    "end": "2023-05-02T14:00:00Z",
+    "type": "unavailable",
+    "group": "group-1649000000000",
+    "info": "Säännölliset huoltotyöt",
+    "airfieldCode": "EFHK"
+  },
+  {
+    "id": 6,
+    "start": "2023-05-03T12:00:00Z",
+    "end": "2023-05-03T14:00:00Z",
+    "type": "unavailable",
+    "group": "group-1649000000000",
+    "info": "Säännölliset huoltotyöt",
+    "airfieldCode": "EFHK"
+  },
+  ...
+]
+```
+
 ### 5. Päivitä varausikkuna ryhmä
 
 - Menetelmä: PUT
@@ -204,11 +270,40 @@ PUT /api/timeslots/group/group-2023-05-01T23:59:59Z
 ##### Lähetettävä data
 
 ```
+{
+  "startingFrom": "2023-05-01T00:00:00Z",
+  "startTimeOfDay": {
+    "hours": 9,
+    "minutes": 0
+  },
+  "endTimeOfDay": {
+    "hours": 17,
+    "minutes": 0
+  }
+}
 ```
 
 ##### Vastaus
 
 ```
+[
+  {
+    "id": 1,
+    "start": "2023-05-01T09:00:00Z",
+    "end": "2023-05-01T17:00:00Z",
+    "type": "available",
+    "group": "group-2023-05-01T23:59:59Z",
+    "info": null
+  },
+  {
+    "id": 2,
+    "start": "2023-05-02T09:00:00Z",
+    "end": "2023-05-02T17:00:00Z",
+    "type": "available",
+    "group": "group-2023-05-01T23:59:59Z",
+    "info": null
+  }
+]
 ```
 
 # /api/:airfieldCode/reservations
@@ -290,7 +385,7 @@ Reservation 1 deleted
 ### 3. Luo uusi varaus
 - Menetelmä: POST
 - Päätepiste: `/api/:airfieldCode/reservations`
-- Kuvaus: Luo uuden varauksen.
+- Kuvaus: Luo uuden varauksen. Aikavälillä täytyy olla vapaa varausikkuna.
 - Lähetettävä data: JSON-objekti, joka sisältää uuden varauksen tiedot.
 
 ##### Vastaus
@@ -300,6 +395,8 @@ Reservation 1 deleted
 - Vastauksen sisältö: Luotu varausobjekti.
 
 #### Esimerkki
+
+Esimerkki olettaa, että aikavälillä on vapaa varausikkuna.
 
 ##### Pyyntö
 
