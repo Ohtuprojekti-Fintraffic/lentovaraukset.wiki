@@ -1,8 +1,6 @@
 # Käyttöohjeet
 
-## Kirjautumista vaativat toiminnallisuudet
-
-### Varausnäkymä
+## Varausnäkymä
 
 Varattavissa olevat ajat näkyvät kalenterissa vaalealla. Tehdyt varaukset näkyvät mustana.
 
@@ -24,9 +22,7 @@ Varauksen painaminen kalenterissa avaa muokkausikkunan, jossa voidaan muokata ka
 
 <img src=https://user-images.githubusercontent.com/76871257/233765851-816c69c5-26d7-45ad-96ac-17f42f5d8b21.png width=500>
 
-## ATC-käyttäjän oikeuksia vaativat toiminnallisuudet
-
-### Varausikkunanäkymä
+## Varausikkunanäkymä
 
 Varausikkunat, joihin on mahdollista tehdä varauksia, näkyvät vihreänä. Tehdyt varaukset näkyvät taustalla harmaana.
 
@@ -56,7 +52,7 @@ Suljettuja vuoroja, joiden päälle ei voi lisätä varauksia, voi luoda valitse
 
 ![image](https://user-images.githubusercontent.com/76871257/233776841-373d95de-271e-4e49-8862-ee946f4e2e89.png)  
 
-## Ylläpitäjän oikeuksia vaativat toiminnallisuudet
+## Asetusten muokkkaaminen
 
 ### Lentokentän asetusten muokkaaminen
 
