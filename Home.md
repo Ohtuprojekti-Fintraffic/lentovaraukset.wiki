@@ -2,6 +2,7 @@
 
 ## Käyttöohjeet
 ### [Käyttöohjeet](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Kayttoohjeet)
+### [Käyttäjähallinta](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Kayttajahallinta)
 
 ## API
 ### [Koululentovaraus API](https://github.com/Ohtuprojekti-Fintraffic/lentovaraukset/wiki/Koululentovaraus-API)
