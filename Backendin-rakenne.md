@@ -1,7 +1,0 @@
-# Backend
-
-## Express
-
-# Tietokanta
-
-## PostgreSQL
