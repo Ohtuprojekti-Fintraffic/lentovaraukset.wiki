@@ -26,7 +26,7 @@ Varauksen painaminen kalenterissa avaa muokkausikkunan, jossa voidaan muokata ka
 
 Varausikkunat, joihin on mahdollista tehdä varauksia, näkyvät vihreänä. Tehdyt varaukset näkyvät taustalla harmaana.
 
-![image](https://user-images.githubusercontent.com/76871257/233766589-d3d7ce20-0d4d-4d69-bc4f-1aa8b1fbbe9c.png)
+![image](https://user-images.githubusercontent.com/76871257/236238417-ec0d8340-3abf-40ec-8bc6-00c82c8d4ea7.png)
 
 ### Varausikkunoiden luominen ja muokkaaminen
 
