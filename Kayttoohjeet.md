@@ -42,7 +42,7 @@ Varausikkunan toistuvuus määritetään olemassa olevaa varausikkunaa painamall
 
 ### Toistuvan varausikkunan muokkaaminen
 
-Kaikkia toistuvaan ryhmään kuuluvia varausikkunoita voidaan muokata samalla kertaa muokkaamalla yhtä ryhmään kuuluvaa ikkunaa.
+Kaikkia toistuvaan ryhmään kuuluvia varausikkunoita voidaan muokata tai poistaa samalla kertaa muokkaamalla yhtä ryhmään kuuluvaa ikkunaa.
 
 <img src=https://user-images.githubusercontent.com/76871257/233767730-9629a92b-26ba-4940-a6e0-36d8a6b15d66.png width=500>
 
